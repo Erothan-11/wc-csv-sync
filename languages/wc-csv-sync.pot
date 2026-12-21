@@ -1,0 +1,623 @@
+# Copyright (C) 2026 Fran Rudes
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-21T12:31:21+00:00\n"
+"Project-Id-Version: CSV Sync for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Erothan-11/wc-csv-sync/issues\n"
+"X-Domain: wc-csv-sync\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: wc-csv-sync.php:3
+msgid "CSV Sync for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wc-csv-sync.php:4
+msgid "https://github.com/Erothan-11/wc-csv-sync"
+msgstr ""
+
+#. Description of the plugin
+#: wc-csv-sync.php:5
+msgid "Update price, sale price, stock and status of existing products from a supplier CSV, with a preview, batch processing, a downloadable report and one-click revert."
+msgstr ""
+
+#. Author of the plugin
+#: wc-csv-sync.php:10
+msgid "Fran Rudes"
+msgstr ""
+
+#. Author URI of the plugin
+#: wc-csv-sync.php:11
+msgid "https://github.com/Erothan-11"
+msgstr ""
+
+#: includes/class-wccs-admin.php:35
+#: includes/class-wccs-admin.php:286
+msgid "CSV Sync"
+msgstr ""
+
+#: includes/class-wccs-admin.php:45
+#: includes/class-wccs-admin.php:370
+msgid "Open"
+msgstr ""
+
+#: includes/class-wccs-admin.php:64
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-wccs-admin.php:114
+msgid "Upload a .csv, .tsv or .txt file. Save spreadsheets as CSV first."
+msgstr ""
+
+#: includes/class-wccs-admin.php:118
+msgid "The file could not be read or is too large."
+msgstr ""
+
+#: includes/class-wccs-admin.php:125
+msgid "pasted text"
+msgstr ""
+
+#: includes/class-wccs-admin.php:129
+msgid "Choose a file or paste the CSV contents."
+msgstr ""
+
+#: includes/class-wccs-admin.php:136
+msgid "The CSV needs a header row, at least two columns and one data row."
+msgstr ""
+
+#: includes/class-wccs-admin.php:164
+msgid "This run can no longer be changed."
+msgstr ""
+
+#: includes/class-wccs-admin.php:177
+msgid "Separator changed. Check the column mapping again."
+msgstr ""
+
+#: includes/class-wccs-admin.php:239
+msgid "Changes queued. They are applied in the background in small batches."
+msgstr ""
+
+#: includes/class-wccs-admin.php:255
+msgid "Revert queued."
+msgstr ""
+
+#: includes/class-wccs-admin.php:268
+#: includes/class-wccs-planner.php:93
+msgid "Run not found."
+msgstr ""
+
+#: includes/class-wccs-admin.php:300
+msgid "All runs"
+msgstr ""
+
+#: includes/class-wccs-admin.php:324
+msgid "Update prices, stock and status of existing products from a CSV. Nothing changes until you review the preview and press Apply. Products are never created."
+msgstr ""
+
+#: includes/class-wccs-admin.php:330
+msgid "CSV file"
+msgstr ""
+
+#. translators: %s: maximum upload size.
+#: includes/class-wccs-admin.php:336
+#, php-format
+msgid "UTF-8, UTF-8 with BOM or Windows-1252 (Excel \"CSV\"). Separator ; , or tab is detected. Maximum %s."
+msgstr ""
+
+#: includes/class-wccs-admin.php:342
+msgid "Or paste"
+msgstr ""
+
+#: includes/class-wccs-admin.php:346
+msgid "Continue to column mapping"
+msgstr ""
+
+#: includes/class-wccs-admin.php:354
+msgid "Recent runs"
+msgstr ""
+
+#: includes/class-wccs-admin.php:356
+msgid "Date"
+msgstr ""
+
+#: includes/class-wccs-admin.php:356
+msgid "Source"
+msgstr ""
+
+#: includes/class-wccs-admin.php:356
+msgid "Status"
+msgstr ""
+
+#: includes/class-wccs-admin.php:356
+#: includes/class-wccs-admin.php:595
+msgid "Rows"
+msgstr ""
+
+#: includes/class-wccs-admin.php:356
+msgid "Changes"
+msgstr ""
+
+#: includes/class-wccs-admin.php:356
+#: includes/class-wccs-report.php:26
+msgid "Not found"
+msgstr ""
+
+#: includes/class-wccs-admin.php:366
+msgid "can be reverted"
+msgstr ""
+
+#: includes/class-wccs-admin.php:384
+msgid "Mapping"
+msgstr ""
+
+#: includes/class-wccs-admin.php:385
+msgid "Preview"
+msgstr ""
+
+#: includes/class-wccs-admin.php:386
+msgid "Queued"
+msgstr ""
+
+#: includes/class-wccs-admin.php:387
+msgid "Applying"
+msgstr ""
+
+#: includes/class-wccs-admin.php:388
+#: includes/class-wccs-report.php:30
+msgid "Applied"
+msgstr ""
+
+#: includes/class-wccs-admin.php:389
+msgid "Reverting"
+msgstr ""
+
+#: includes/class-wccs-admin.php:390
+#: includes/class-wccs-report.php:32
+msgid "Reverted"
+msgstr ""
+
+#: includes/class-wccs-admin.php:405
+msgid "(not in file)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:461
+msgid "semicolon"
+msgstr ""
+
+#: includes/class-wccs-admin.php:462
+msgid "comma"
+msgstr ""
+
+#: includes/class-wccs-admin.php:463
+msgid "tab"
+msgstr ""
+
+#: includes/class-wccs-admin.php:464
+msgid "pipe"
+msgstr ""
+
+#. translators: 1: run id, 2: file name.
+#: includes/class-wccs-admin.php:470
+#, php-format
+msgid "Run #%1$d: %2$s"
+msgstr ""
+
+#. translators: 1: encoding, 2: separator name, 3: number of data rows, 4: number of columns.
+#: includes/class-wccs-admin.php:476
+#, php-format
+msgid "Encoding: %1$s. Separator: %2$s. %3$d data rows, %4$d columns."
+msgstr ""
+
+#: includes/class-wccs-admin.php:504
+msgid "Separator"
+msgstr ""
+
+#: includes/class-wccs-admin.php:514
+msgid "Find products by"
+msgstr ""
+
+#: includes/class-wccs-admin.php:517
+#: includes/class-wccs-report.php:53
+msgid "SKU"
+msgstr ""
+
+#: includes/class-wccs-admin.php:518
+msgid "EAN / GTIN / UPC / ISBN"
+msgstr ""
+
+#: includes/class-wccs-admin.php:520
+msgid "in column"
+msgstr ""
+
+#: includes/class-wccs-admin.php:525
+msgid "EAN/GTIN is looked up in the WooCommerce \"GTIN, UPC, EAN or ISBN\" field first, then in the meta key below."
+msgstr ""
+
+#: includes/class-wccs-admin.php:527
+msgid "EAN/GTIN is looked up in the meta key below."
+msgstr ""
+
+#: includes/class-wccs-admin.php:534
+msgid "Barcode meta key"
+msgstr ""
+
+#: includes/class-wccs-admin.php:538
+msgid "Fields"
+msgstr ""
+
+#: includes/class-wccs-admin.php:541
+msgid "May change"
+msgstr ""
+
+#: includes/class-wccs-admin.php:541
+msgid "Column"
+msgstr ""
+
+#: includes/class-wccs-admin.php:554
+msgid "Options"
+msgstr ""
+
+#: includes/class-wccs-admin.php:556
+msgid "Only lower stock (never raise the quantity)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:557
+msgid "Ignore empty cells (when off, an empty sale price removes the sale)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:558
+msgid "Decimal separator"
+msgstr ""
+
+#: includes/class-wccs-admin.php:560
+msgid "Detect (12,50 and 12.50 both mean twelve and a half)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:561
+msgid "Comma (1.234,50)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:562
+msgid "Dot (1,234.50)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:567
+msgid "Do not touch products in"
+msgstr ""
+
+#: includes/class-wccs-admin.php:568
+msgid "Subcategories are included. Ctrl/Cmd+click to select several."
+msgstr ""
+
+#: includes/class-wccs-admin.php:571
+msgid "Remove the sale price in"
+msgstr ""
+
+#: includes/class-wccs-admin.php:572
+msgid "For products sold at a fixed price, such as books in some countries. Only products listed in the file are changed."
+msgstr ""
+
+#: includes/class-wccs-admin.php:575
+msgid "Build preview"
+msgstr ""
+
+#. translators: 1: run id, 2: file name, 3: status.
+#: includes/class-wccs-admin.php:592
+#, php-format
+msgid "Run #%1$d: %2$s (%3$s)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:596
+msgid "Products found"
+msgstr ""
+
+#: includes/class-wccs-admin.php:597
+msgid "Products to change"
+msgstr ""
+
+#. translators: %d: number of field changes.
+#: includes/class-wccs-admin.php:627
+#, php-format
+msgid "Apply %d change"
+msgid_plural "Apply %d changes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-wccs-admin.php:636
+msgid "Change mapping"
+msgstr ""
+
+#: includes/class-wccs-admin.php:638
+msgid "Download report (CSV)"
+msgstr ""
+
+#: includes/class-wccs-admin.php:640
+msgid "Put back the previous values of every product changed by this run?"
+msgstr ""
+
+#: includes/class-wccs-admin.php:643
+msgid "Revert this run"
+msgstr ""
+
+#. translators: %d: number of field changes still pending.
+#: includes/class-wccs-admin.php:651
+#, php-format
+msgid "Processing in the background: %d changes left. This page reloads every 10 seconds."
+msgstr ""
+
+#: includes/class-wccs-admin.php:655
+msgid "A newer run has been applied after this one. Revert that one first to revert this run."
+msgstr ""
+
+#: includes/class-wccs-admin.php:682
+msgid "All"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+#: includes/class-wccs-report.php:50
+msgid "Line"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+#: includes/class-wccs-report.php:51
+msgid "Identifier"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+#: includes/class-wccs-report.php:54
+msgid "Product"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+#: includes/class-wccs-report.php:55
+msgid "Field"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+msgid "Current"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+msgid "New"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+#: includes/class-wccs-report.php:58
+msgid "Result"
+msgstr ""
+
+#: includes/class-wccs-admin.php:703
+#: includes/class-wccs-report.php:59
+msgid "Note"
+msgstr ""
+
+#: includes/class-wccs-admin.php:708
+msgid "Nothing here."
+msgstr ""
+
+#: includes/class-wccs-applier.php:49
+msgid "Only a previewed run can be applied."
+msgstr ""
+
+#. translators: %d: run id.
+#: includes/class-wccs-applier.php:54
+#, php-format
+msgid "Run #%d is still being processed. Wait until it finishes."
+msgstr ""
+
+#: includes/class-wccs-applier.php:69
+msgid "Only the most recent applied run can be reverted. Revert newer runs first."
+msgstr ""
+
+#: includes/class-wccs-applier.php:175
+#: includes/class-wccs-applier.php:264
+msgid "Product no longer exists"
+msgstr ""
+
+#: includes/class-wccs-applier.php:193
+msgid "Already had this value at apply time"
+msgstr ""
+
+#: includes/class-wccs-applier.php:201
+msgid "Stock dropped below the file value before apply"
+msgstr ""
+
+#: includes/class-wccs-applier.php:211
+#: includes/class-wccs-planner.php:338
+msgid "Sale price is not lower than the regular price"
+msgstr ""
+
+#. translators: %s: current value.
+#: includes/class-wccs-applier.php:277
+#, php-format
+msgid "Changed after the run (now \"%s\"); left as is"
+msgstr ""
+
+#: includes/class-wccs-fields.php:22
+msgid "Regular price"
+msgstr ""
+
+#: includes/class-wccs-fields.php:23
+msgid "Sale price"
+msgstr ""
+
+#: includes/class-wccs-fields.php:24
+msgid "Stock quantity"
+msgstr ""
+
+#: includes/class-wccs-fields.php:25
+msgid "Stock status"
+msgstr ""
+
+#: includes/class-wccs-fields.php:26
+msgid "Product status"
+msgstr ""
+
+#: includes/class-wccs-fields.php:151
+msgid "Not a number"
+msgstr ""
+
+#: includes/class-wccs-fields.php:154
+msgid "Negative price"
+msgstr ""
+
+#: includes/class-wccs-fields.php:161
+msgid "Stock must be a whole number"
+msgstr ""
+
+#: includes/class-wccs-fields.php:164
+msgid "Negative stock"
+msgstr ""
+
+#: includes/class-wccs-fields.php:196
+msgid "Unknown stock status"
+msgstr ""
+
+#: includes/class-wccs-fields.php:211
+msgid "Unknown product status (use publish, draft, pending or private)"
+msgstr ""
+
+#: includes/class-wccs-fields.php:213
+msgid "Unknown field"
+msgstr ""
+
+#. translators: %d: column number.
+#: includes/class-wccs-parser.php:271
+#, php-format
+msgid "Column %d"
+msgstr ""
+
+#: includes/class-wccs-planner.php:96
+msgid "This run has already been applied."
+msgstr ""
+
+#: includes/class-wccs-planner.php:131
+msgid "Choose the column that identifies the products (SKU or EAN/GTIN)."
+msgstr ""
+
+#: includes/class-wccs-planner.php:144
+msgid "Map at least one column to a field that may change."
+msgstr ""
+
+#: includes/class-wccs-planner.php:201
+msgid "Identifier in scientific notation (format the column as text in the spreadsheet)"
+msgstr ""
+
+#: includes/class-wccs-planner.php:203
+msgid "Empty identifier"
+msgstr ""
+
+#. translators: %d: number of rows.
+#: includes/class-wccs-planner.php:209
+#, php-format
+msgid "Identifier appears in %d rows; none of them is applied"
+msgstr ""
+
+#: includes/class-wccs-planner.php:215
+#: includes/class-wccs-planner.php:227
+msgid "No product with this identifier"
+msgstr ""
+
+#. translators: %s: list of product ids.
+#: includes/class-wccs-planner.php:220
+#, php-format
+msgid "Several products share this identifier: %s"
+msgstr ""
+
+#. translators: %d: CSV line number.
+#: includes/class-wccs-planner.php:232
+#, php-format
+msgid "Same product as line %d"
+msgstr ""
+
+#: includes/class-wccs-planner.php:240
+msgid "Product is in an excluded category"
+msgstr ""
+
+#: includes/class-wccs-planner.php:302
+msgid "Empty cell"
+msgstr ""
+
+#: includes/class-wccs-planner.php:315
+msgid "Variable and grouped products have no price of their own; use the variation SKUs"
+msgstr ""
+
+#: includes/class-wccs-planner.php:320
+msgid "Stock management is off for this product"
+msgstr ""
+
+#: includes/class-wccs-planner.php:324
+msgid "Only lower stock is allowed"
+msgstr ""
+
+#: includes/class-wccs-planner.php:329
+msgid "Stock status follows the quantity for this product"
+msgstr ""
+
+#: includes/class-wccs-planner.php:349
+msgid "Category rule: no sale price"
+msgstr ""
+
+#: includes/class-wccs-report.php:22
+msgid "Will change"
+msgstr ""
+
+#: includes/class-wccs-report.php:23
+msgid "Unchanged"
+msgstr ""
+
+#: includes/class-wccs-report.php:24
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-wccs-report.php:25
+msgid "Invalid value"
+msgstr ""
+
+#: includes/class-wccs-report.php:27
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-wccs-report.php:28
+msgid "Ambiguous"
+msgstr ""
+
+#: includes/class-wccs-report.php:29
+msgid "Excluded category"
+msgstr ""
+
+#: includes/class-wccs-report.php:31
+msgid "Failed"
+msgstr ""
+
+#: includes/class-wccs-report.php:33
+msgid "Not reverted (changed since)"
+msgstr ""
+
+#: includes/class-wccs-report.php:34
+msgid "Revert failed"
+msgstr ""
+
+#: includes/class-wccs-report.php:52
+msgid "Product ID"
+msgstr ""
+
+#: includes/class-wccs-report.php:56
+msgid "Before"
+msgstr ""
+
+#: includes/class-wccs-report.php:57
+msgid "After"
+msgstr ""
+
+#: wc-csv-sync.php:66
+msgid "CSV Sync for WooCommerce needs WooCommerce to be installed and active."
+msgstr ""
