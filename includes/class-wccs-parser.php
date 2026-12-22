@@ -139,18 +139,30 @@ final class WCCS_Parser {
 	}
 
 	/**
-	 * Guess the delimiter from the first lines: the candidate that appears the same
-	 * number of times (and at least once) on every sampled line wins.
+	 * Guess the delimiter from the first records: the candidate that appears the same
+	 * number of times (and at least once) on every sampled record wins.
 	 *
 	 * @param string $text UTF-8 text.
 	 * @return string
 	 */
 	public static function detect_delimiter( $text ) {
-		$lines = array();
+		$lines  = array();
+		$record = '';
+		$quoted = false;
 		foreach ( explode( "\n", $text ) as $line ) {
-			if ( '' !== trim( $line ) ) {
-				$lines[] = $line;
+			$record .= $line;
+			// Doubled quotes cancel in pairs. A newline inside a field is not a record boundary.
+			if ( 1 === substr_count( $line, '"' ) % 2 ) {
+				$quoted = ! $quoted;
 			}
+			if ( $quoted ) {
+				$record .= "\n";
+				continue;
+			}
+			if ( '' !== trim( $record ) ) {
+				$lines[] = $record;
+			}
+			$record = '';
 			if ( count( $lines ) >= 10 ) {
 				break;
 			}
